@@ -1,0 +1,9 @@
+{
+  "name": "pony-upgrader",
+  "version": "1.0.0",
+  "description": "Апгрейдер на персонажах My Little Pony",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
